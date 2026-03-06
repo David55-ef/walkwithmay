@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>shop</title>
+    <link rel="stylesheet" href="./CSS/style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <a href="./index.html" class="logo">
+        <img src="./Assets/logo.jpg" alt="Walk with May Logo" />
+      </a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="./shop.html">Shop</a></li>
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+    </header>
+    <main class="product-detail-page">
+      <section class="product-visuals">
+        <canvas id="shoe-3d-viewer"></canvas>
+      </section>
+
+      <section class="product-info">
+        <h1>[Shoe Name]</h1>
+
+        <div class="sizing-module">
+          <p class="ai-recommendation-text">
+            Need size confidence? Click below:
+          </p>
+          <button id="ai-scan-btn" class="action-btn">
+            Find Your Perfect Fit with May's AI 🦶
+          </button>
+          <p id="ai-result" class="hidden"></p>
+        </div>
+
+        <button id="ar-try-on-btn" class="action-btn ar-enabled">
+          See Them On Your Feet (AR) 📸
+        </button>
+
+        <div class="purchase-box">
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./JS/Three.js"></script>
+  </body>
+</html>

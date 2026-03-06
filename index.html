@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Walk with May - Your Next Step</title>
+    <link rel="stylesheet" href="./CSS/style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <a href="./index.html" class="logo">
+        <img src="./Assets/logo.jpg" alt="Walk with May Logo" />
+      </a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="./shop.html">Shop</a></li>
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+    </header>
+
+    <section class="hero-slideshow">
+      <div class="slides">
+        <div
+          class="slide active"
+          style="background-image: url('./Assets/Brick\ collection.webp')"
+        >
+          <div class="hero-content">
+            <h1>Where is your next step taking you today?</h1>
+            <p>Find comfort, style, and adventure in every pair.</p>
+          </div>
+        </div>
+        <div
+          class="slide"
+          style="background-image: url('./Assets/collection6.webp')"
+        >
+          <div class="hero-content">
+            <h1>Engineered for Comfort. Designed for Life.</h1>
+            <p>Experience the difference with May's Sizing AI.</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-dots"></div>
+    </section>
+
+    <section class="path-cards-section">
+      <h2 class="visually-hidden">Choose Your Path</h2>
+      <div class="path-cards-container">
+        <a href="shop.html?path=comfort" class="path-card">
+          <div class="icon-comfort"></div>
+          <h3>Comfort & Recovery</h3>
+        </a>
+        <a href="shop.html?path=adventure" class="path-card">
+          <div class="icon-adventure"></div>
+          <h3>Adventure & Trail</h3>
+        </a>
+        <a href="shop.html?path=everyday" class="path-card">
+          <div class="icon-everyday"></div>
+          <h3>Everyday & Style</h3>
+        </a>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials-section">
+      <h2>Trusted by Walkers Everywhere</h2>
+      <div class="testimonial-slider">
+        <div class="testimonial-card">
+          <img
+            src="./Assets/Event14.jpeg"
+            alt="Customer Jane Doe"
+            class="testimonial-img"
+          />
+          <p>
+            "The Adventure & Trail shoes changed my hiking game. Absolutely no
+            blisters, even on the first run!"
+          </p>
+          <h4>— Jane D., Avid Hiker</h4>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="contact"
+      class="contact-section"
+      style="background-image: url('./Assets/Yellowimg.jpeg')"
+    >
+      <div class="contact-form-container">
+        <h2>Let's Talk</h2>
+        <form class="contact-form">
+          <input type="text" name="name" placeholder="Name" required />
+          <input
+            type="email"
+            name="email"
+            placeholder="Email Address"
+            required
+          />
+          <input
+            type="tel"
+            name="phone"
+            placeholder="Phone Number (Optional)"
+          />
+          <textarea
+            name="message"
+            placeholder="Your Message"
+            required
+          ></textarea>
+          <button type="submit" class="send-btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="main-footer">
+      <p>&copy; 2025 Walk with May. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </footer>
+
+    <div class="ai-assistant-bubble">May's AI</div>
+
+    <script src="./JS/apps.js"></script>
+  </body>
+</html>

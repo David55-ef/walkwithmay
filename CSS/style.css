@@ -1,0 +1,323 @@
+/* --- Global & Branding --- */
+:root {
+  --color-primary: #ff9933; /* Your orange brand color */
+  --color-dark: #333;
+  --color-light: #f4f4f4;
+  --font-sans: "Arial", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-dark);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-dark);
+}
+
+/* --- 1. Header and Navigation (Mobile First) --- */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.logo img {
+  height: 30px; /* Logo size */
+}
+
+.main-nav {
+  display: none; /* Hidden by default on mobile */
+}
+
+.nav-toggle {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--color-dark);
+}
+
+.main-nav.active {
+  display: block;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  z-index: 100;
+  padding: 1rem 0;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-nav li a {
+  display: block;
+  padding: 0.75rem 0;
+  font-weight: bold;
+  color: var(--color-dark);
+}
+
+/* --- 2. Hero Slideshow --- */
+.hero-slideshow {
+  position: relative;
+  height: 60vh; /* Mobile height */
+  overflow: hidden;
+}
+
+.slides {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  width: 100%;
+  flex-shrink: 0;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.hero-content {
+  color: white;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.hero-content h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Path Cards Section (Mobile) */
+.path-cards-container {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.5rem;
+  gap: 1rem;
+}
+
+.path-card {
+  background-color: var(--color-light);
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+/* --- 3. Testimonials Section --- */
+.testimonials-section {
+  padding: 3rem 1.5rem;
+  text-align: center;
+  background-color: var(--color-light);
+}
+
+.testimonial-slider {
+  overflow-x: auto; /* Allow horizontal scroll on mobile */
+  display: flex;
+  gap: 2rem;
+  padding: 1rem 0;
+}
+
+.testimonial-card {
+  flex: 0 0 80%; /* Takes 80% of viewport width on mobile */
+  min-width: 250px;
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+/* --- 4. Contact Section --- */
+.contact-section {
+  background-size: cover;
+  background-position: center;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.contact-form-container {
+  max-width: 400px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.send-btn {
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* --- 5. Footer --- */
+.main-footer {
+  background-color: var(--color-dark);
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.footer-links a {
+  color: white;
+  margin: 0 0.5rem;
+}
+
+/* --- 6. Gallery Page (Mobile First Grid) --- */
+.gallery-main {
+  padding: 2rem 1rem;
+}
+
+.ugc-gallery-grid {
+  display: grid;
+  /* Default: single column on small mobile */
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.grid-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+/* ======================================= */
+/* --- 7. MEDIA QUERIES (The Crucial Step) --- */
+/* ======================================= */
+
+/* Tablet & Smaller Desktop (min-width: 768px) */
+@media (min-width: 768px) {
+  /* Navigation */
+  .nav-toggle {
+    display: none;
+  }
+  .main-nav {
+    display: block;
+    position: static;
+    box-shadow: none;
+  }
+  .main-nav ul {
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+  .main-nav li a {
+    padding: 0;
+  }
+
+  /* Hero */
+  .hero-slideshow {
+    height: 70vh;
+  }
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+
+  /* Path Cards */
+  .path-cards-container {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  /* Testimonials */
+  .testimonial-slider {
+    justify-content: center;
+    overflow-x: hidden; /* No scrolling needed on larger screens */
+  }
+  .testimonial-card {
+    flex: 0 0 30%; /* Show three cards */
+  }
+
+  /* Gallery Grid */
+  .ugc-gallery-grid {
+    /* Tablet: 2 or 3 columns, adapting */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+/* Larger Desktop (min-width: 1200px) */
+@media (min-width: 1200px) {
+  .main-header {
+    padding: 1rem 4rem;
+  }
+  .hero-slideshow {
+    height: 85vh;
+  }
+  .hero-content h1 {
+    font-size: 4rem;
+  }
+
+  /* Gallery Grid (More dynamic, masonry-like effect) */
+  .ugc-gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: minmax(200px, auto); /* Allows items to span rows */
+  }
+  /* Example: Making some items span 2 rows/columns for a dynamic look */
+  .grid-item:nth-child(3n + 1) {
+    grid-column: span 2;
+  }
+  .grid-item:nth-child(4n + 2) {
+    grid-row: span 2;
+  }
+}
